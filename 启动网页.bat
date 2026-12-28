@@ -1,0 +1,3 @@
+@echo off
+echo 正在启动单细胞数据网页，请不要关闭此黑框...
+Rscript -e "shiny::runApp('.', launch.browser = TRUE)"
